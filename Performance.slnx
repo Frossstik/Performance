@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Элементы решения/">
+    <File Path="author.txt" />
+  </Folder>
+  <Project Path="task1/task1.csproj" />
+  <Project Path="task2/task2.csproj" />
+  <Project Path="task3/task3.csproj" />
+  <Project Path="task4/task4.csproj" />
+</Solution>
